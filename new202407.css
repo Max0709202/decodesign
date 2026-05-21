@@ -1,0 +1,980 @@
+.banner__img-sp {
+    display: none;
+}
+
+.ryoukin__text {
+    font-size: 1.6277vw;
+    font-family: "Noto Sans JP", sans-serif;
+    color: #E4007F;
+    margin-top: 2%;
+    line-height: 120%;
+    font-weight: 900;
+    letter-spacing: 0.1rem;
+    margin-bottom: 3%;
+}
+
+.ryoukin__riyuu1 {
+    font-size: 1.6277vw;
+    font-family: "Noto Sans JP", sans-serif;
+    color: #fff;
+    background-color: #E4007F;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.6% 0;
+    font-weight: 900;
+    letter-spacing: 0.1rem;
+    margin-bottom: 1%;
+}
+
+.ryoukin__riyuu2 {
+    font-size: 1.6277vw;
+    font-family: "Noto Sans JP", sans-serif;
+    color: #fff;
+    background-color: #E4007F;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.6% 0;
+    font-weight: 900;
+    margin-top: 2%;
+    margin-bottom: 1%;
+    letter-spacing: 0.1rem;
+}
+
+.ryoukin__riyuu-text {
+    font-size: 15px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.05rem;
+}
+
+.ryoukin__jinkenhi-wrap {
+    display: flex;
+}
+
+.ryoukin__jinkenhi-img {
+    width: 30%;
+}
+
+.ryoukin__jinkenhi-img img {
+    width: 100%;
+}
+
+.ryoukin__jinkenhi-text {
+    width: 40%;
+    text-align: center;
+    font-size: 19px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+}
+
+.jinkenhi__img {
+    margin-top: 2%;
+}
+
+.jinkenhi__change-color1 {
+    color: #036EB8;
+}
+
+.jinkenhi__change-color2 {
+    color: #D70051;
+}
+
+.desing__title-samazama {
+    display: block;
+    width: 100%;
+    margin-top: 4.5%;
+}
+
+.poster__seisaku-wrap {
+    display: flex;
+}
+
+.poster__text-wrap {
+    width: 68%;
+    box-sizing: border-box;
+    padding-right: 10px;
+}
+
+.poster__text-wrap p {
+    font-size: 15px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    line-height: 130%;
+    letter-spacing: 0.05rem;
+
+}
+
+.gazouseisaku__icon-img {
+    margin-top: 3%;
+    margin-left: 1vw;
+}
+
+.dougaseisaku__content1 {
+    display: flex;
+}
+
+.dougaseisaku__content1 p {
+    font-size: 15px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    line-height: 130%;
+    letter-spacing: 0.05rem;
+}
+
+.dougaseisaku__content1 figure {
+    padding-left: 37px;
+}
+
+.dougaseisaku__content2 {
+    margin-top: 3%;
+}
+.dougaseisaku__content2 p {
+    font-size: 15px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    line-height: 130%;
+    letter-spacing: 0.05rem;
+}
+
+.eizouseisaku__icon-img {
+    margin-top: 3%;
+    margin-left: 1vw;
+}
+
+
+.webseisaku__text-wrap p {
+    font-size: 15px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    line-height: 130%;
+    letter-spacing: 0.05rem;
+}
+
+.webseisaku__img-wrap {
+    display: flex;
+    width: 100%;
+    margin-top: 3%;
+}
+
+.webseisaku__img {
+    width: 50%;
+}
+
+.originalgoods__title-wrap {
+    background-color: #EA5514;
+    color: #fff;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    font-size: 33.2px;
+    text-align: center;
+    padding: 1%;
+    box-sizing: border-box;
+    margin-top: 5%;
+}
+
+.originalgoods__container {
+    display: flex;
+    margin-top: 4.5%;
+}
+
+.originalgoods__text-wrap {
+    width: 68%;
+}
+
+.originalgoods__text-wrap p {
+    font-size: 15px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+}
+
+.event__title-wrap {
+    background-color: #00A29A;
+    color: #fff;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    font-size: 33.2px;
+    text-align: center;
+    padding: 1%;
+    box-sizing: border-box;
+    margin-top: 5%;
+}
+
+.event__text-wrap p {
+    font-size: 15px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+}
+
+.goaisatu__img {
+    width: 105%;
+    margin-top: 5%;
+    margin-left: -1vw;
+}
+
+.osirase__img {
+    margin-top: 3%;
+}
+
+.mitumori__container {
+    border-top: solid 1px #CCCDCD;
+}
+
+.mitumori__container p {
+    font-size: 15px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 500;
+}
+
+.contact__btn {
+    margin-top: 8%;
+}
+
+.b__btn-wrap {
+    margin-top: -5%;
+}
+
+.seo-text {margin: 20px;padding-bottom: 10px;text-align: center;}
+.seo-text .lead {padding: 7px 10px;margin-bottom: 10px;color: #ffffff;font-size: 16px;background-color: #c41919;border: 5px double #ffffff;border-radius: 10px;}
+.seo-text .text {font-size: 13px;text-align: left;}
+.seo-text .text strong, .seo-text .text em {font-weight: normal !important;font-style: normal !important;}
+.content-link a {padding: 5px 15px;color: #000;border-top: 1px solid #000;border-right: 1px solid #000;border-left: 1px solid #000;border-bottom: 1px solid #000;transition: all 0.3s linear;display: inline-block;}
+.content-link a:hover {color: #d31414;border-top: 1px solid #d31414;border-right: 1px solid #d31414;border-left: 1px solid #d31414;border-bottom: 1px solid #d31414;}
+.seo-text .text {
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+}
+
+.content-link {
+    margin-top: 4%;
+}
+.content-link a {
+    font-family: "Noto Sans JP", sans-serif;
+}
+
+.banner__3-wrap {
+    gap: 0.5rem;
+}
+
+#media_image-12 {
+    margin-top: 5%;
+}
+
+#block-6 {
+    margin-top: -5%;
+}
+
+
+/* 動画制作css */
+.dougaseisaku__title-line {
+    width: 100%;
+    display: block;
+    margin-top: -6%;
+}
+
+.dougaseisaku__title {
+    border-top: solid 4px #E60012;
+    font-size: 30px;
+    width: 100%;
+    display: block;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 900;
+    color: #E60012;
+    line-height: 120%;
+    letter-spacing: 0.1rem;
+}
+
+.page__title-wrap header.entry-header {
+    border-top: solid 3px #E60012;
+	padding-top: 0.5em;
+}
+
+.page__title-wrap .entry-header .entry-title {
+    color: #E60012;
+}
+
+.dougaseisaku__text-1 {
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    font-size: 1.1em;
+}
+
+.dougaseisaku__text-2 {
+    margin-top: 4%;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    font-size: 1.1em;
+    letter-spacing: -0.1rem;
+}
+
+.dougaseisaku__title-wrap {
+    background-color: #172A88;
+    font-size: 20px;
+    color: #fff;
+    box-sizing: border-box;
+    padding: 1% 0 1% clamp(15px, 2vw, 28px);
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    position: relative;
+}
+
+.dougaseisaku__title-wrap::before {
+    content: '';
+    width: 4px;
+    height: 72%;
+    top: 13%;
+    left: 1vw;
+    position: absolute;
+    background-color: #fff;
+}
+
+/* お問い合わせフォームcss */
+
+.wp_social_bookmarking_light {
+    display: none;
+}
+.color__wrap {
+    background-color: #efefef;
+    width: 98%;
+}
+
+.dashed__wrap {
+    color: #efefef;
+}
+
+.margin__top-class {
+    margin-top: 4%;
+}
+
+
+.line__class {
+    position: relative;
+    margin: 3% 0 7% 0;
+}
+.line__class::after {
+    position: absolute;
+    content: '';
+    width: 100%;
+    height: 1.5px;
+    top: 0px;
+    left: 0px;
+    background-image: linear-gradient(to right, #000 5px, transparent 2px);
+    background-size: 11px 2px;
+    background-repeat: repeat-x;
+    background-position: bottom;
+}
+
+.margin__top-class2 {
+    margin-top: 2%;
+}
+
+.font__wrap {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+}
+
+.name__span {
+    color: #ff0000;
+    border: solid 1px #ff0000;
+    border-radius: 1rem;
+    box-sizing: border-box;
+    padding: 2px 0.5vw 0 0.5vw;
+    font-size: 12.5px;
+    line-height: 130%;
+    margin-bottom: 0.4%;
+}
+
+.name__span-2 {
+    font-size: 16px;
+    color: #ff0000;
+}
+
+.name__span-3 {
+    margin-left: 5%;
+    font-size: 14px;
+    color: #ff0000;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+}
+.nini__span {
+    color: #000;
+    border: solid 1px #000;
+    border-radius: 1rem;
+    box-sizing: border-box;
+    padding: 2px 0.5vw 0 0.5vw;
+    font-size: 12.5px;
+    line-height: 130%;
+    margin-bottom: 0.4%;
+}
+
+.toiawase__nyuryoku-wrap {
+    margin-top: 4%;
+    margin-bottom: 2%;
+    position: relative;
+}
+.toiawase__nyuryoku::before {
+    content: '';
+    position: absolute;
+    width: 29px;
+    height: 2px;
+    top: 75%;
+    left: 0px;
+    background-color: #ff0000;
+}
+
+.toiawase__nyuryoku {
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 500;
+    margin-left: 35px;
+    font-size: 16px;
+}
+
+.toiawase__nyuryoku::after {
+    content: '';
+    position: absolute;
+    width: 365px;
+    height: 2px;
+    top: 75%;
+    right: 0px;
+    background-color: #ff0000;
+}
+
+/* 線（ライン）系css */
+@media screen and (max-width:769px) {
+    .toiawase__nyuryoku::after {
+        width: 43%;
+     }
+
+     .line__class::after {
+        width: 53.4vw;
+     }
+}
+@media screen and (max-width:431px) {
+    .toiawase__nyuryoku::after {
+        width: 58%;
+     }
+
+     .line__class::after {
+        width: 88vw;
+     }
+}
+@media screen and (max-width:376px) {
+    .toiawase__nyuryoku::after {
+        width: 52%;
+     }
+
+     .line__class::after {
+        width: 87vw;
+     }
+}
+/* 線（ライン）系ccsここまで */
+
+.border__class {
+    border-bottom: solid 2px #000;
+    line-height: 94%;
+    margin-left: 0.5vw;
+}
+
+.radio__wrap {
+    display: flex;
+    flex-direction: column;
+    margin-top: 2%;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+}
+
+.font__text-wrap{
+    display: flex;
+    flex-direction: column;
+}
+
+.border__class-2 {
+    border-bottom: solid 2px #000;
+    line-height: 94%;
+}
+
+.name__span-4 {
+    font-size: 14px;
+    color: #ff0000;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+}
+.form__kyouyu-span {
+    color: #000;
+}
+
+.radio__nouhinkeisiki-wrap {
+    display: flex;
+    flex-direction: column;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+}
+
+.nouhinkeisiki__text-wrap {
+    font-size: 14px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 500;
+}
+
+.hensyudate__span{
+    color: #920783;
+}
+
+.checkbox__text-wrap {
+    margin-top: 2%;
+}
+.checkbox__text {
+    font-size: 13.5px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    color: #036EB8;
+    border: solid 2px #036EB8;
+    border-radius: 1rem;
+    /* width: 70px; */
+    display: inline;
+    box-sizing: border-box;
+    padding: 0 0.6vw;
+}
+
+.kibounouki__text {
+    font-size: 18px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    margin-left: 1vw;
+}
+
+.upload__file-text {
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.url__wrap {
+    display: flex;
+    align-items: center;
+}
+
+.url__wrap span {
+    margin-left: 1vw;
+    width: 85%;
+}
+
+.textarea__text {
+    font-size: 14px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 500;
+}
+.seisakujirei__text-1,
+.checkbox__seisakujirei {
+    font-size: 16px;
+}
+
+.seisakujirei__text-2 {
+    font-size: 13px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    margin-left: 1vw;
+}
+
+.kiyaku__warp {
+    display: flex;
+    flex-direction: column;
+    margin-top: 2%;
+}
+
+.kiyaku__warp p {
+    display: flex;
+    margin-left: 1vw;
+}
+
+.kiyaku__warp p a:nth-child(2) {
+    margin-left: 1vw;
+}
+
+.kiyaku__warp a {
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 500;
+    color: #000;
+    font-size: 14px;
+    text-decoration-line: none;
+}
+
+.check__ryousyou {
+    font-size: 18px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 500;
+}
+
+/* 画像制作css */
+.gazouseisaku__title-line {
+    width: 100%;
+    display: block;
+    margin-top: -6%;
+}
+
+.gazouseisaku__title {
+    border-top: solid 4px #E60012;
+    font-size: 30px;
+    width: 100%;
+    display: block;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 900;
+    color: #E60012;
+    line-height: 120%;
+    letter-spacing: 0.1rem;
+}
+
+.gazouseisaku__text-font {
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.gazouseisaku__title-wrap {
+    background-color: #EA5514;
+    font-size: 20px;
+    color: #fff;
+    box-sizing: border-box;
+    padding: 1% 0 1% clamp(15px, 2vw, 28px);
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    position: relative;
+}
+
+.gazouseisaku__title-wrap::before {
+    content: '';
+    width: 4px;
+    height: 72%;
+    top: 13%;
+    left: 1vw;
+    position: absolute;
+    background-color: #fff;
+}
+
+.insatusize__box {
+    margin-top: 1%;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 500;
+}
+.wpcf7 select[name="menu-435"] {
+    width: 30%;
+    margin-left: 1vw;
+    font-size: 80%;
+}
+
+.wpcf7 select[name="menu-350"] {
+    width: 30%;
+    margin-left: 3.2vw;
+    font-size: 80%;
+}
+
+.wpcf7 input[name="text-987"] {
+    width: 30%;
+    margin-left: 2.1vw;
+    padding: 0;
+}
+
+/* WEB広告css */
+.webkoukoku__title-line {
+    width: 100%;
+    display: block;
+    margin-top: -6%;
+}
+
+.webkoukoku__title {
+    border-top: solid 4px #F39800;
+    font-size: 30px;
+    width: 100%;
+    display: block;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 900;
+    color: #F39800;
+    line-height: 120%;
+    letter-spacing: 0.1rem;
+}
+
+.webkoukoku__sub-title {
+    background-color: #EA5514;
+    font-size: 20px;
+    color: #fff;
+    box-sizing: border-box;
+    padding: 1% 0 1% clamp(15px, 2vw, 28px);
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 700;
+    position: relative;
+    margin-top: 3%;
+}
+
+.webkoukoku__sub-title::before {
+    content: '';
+    width: 4px;
+    height: 72%;
+    top: 13%;
+    left: 1vw;
+    position: absolute;
+    background-color: #fff;
+}
+
+.webkoukoku__text {
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    margin-top: 1%;
+}
+
+.webkoukoku__text span {
+    color: #E60012;
+}
+
+.webkoukoku__merit-title {
+    font-size: 23.5px;
+    font-family: "Noto Sans JP", sans-serif;
+    font-weight: 900;
+    margin-top: 3%;
+}
+
+.webkoukoku__merit-title1 {
+    color: #13AE67;
+    border-bottom: solid 4px #13AE67; 
+}
+.webkoukoku__merit-title2 {
+    color: #920783;
+    border-bottom: solid 4px #920783; 
+}
+.webkoukoku__merit-title3 {
+    color: #E61673;
+    border-bottom: solid 4px #E61673; 
+}
+.webkoukoku__merit-title4 {
+    color: #036EB8;
+    border-bottom: solid 4px #036EB8; 
+}
+
+.webkoukoku__img {
+    margin-top: 5%;
+}
+
+@media screen and (max-width:431px) {
+    .banner__img-sp {
+        display: block;
+    }
+
+    h1#hpb-page-title {
+        font-size: 11.2px;
+    }
+
+    .ryoukin__text {
+        font-size: 14.5px;
+    }
+
+    .ryoukin__riyuu1 {
+        font-size: 14.5px;
+        padding: 1.6% 0;
+        letter-spacing: 0;
+
+    }
+
+    .ryoukin__riyuu2 {
+        font-size: 14.5px;
+        padding: 1.6% 0;
+        letter-spacing: 0;
+
+    }
+
+    .ryoukin__riyuu-text {
+        font-size: 8.6px;
+    }
+
+    .poster__text-wrap {
+        width: 120%;
+    }
+
+    .poster__text-wrap p {
+        font-size: 8.6px;
+    }
+
+    .dougaseisaku__content1 p {
+        font-size: 8.6px;
+    }
+
+    .dougaseisaku__content1 figure {
+        width: 30%;
+        padding-left: 8px;
+    }
+
+    .dougaseisaku__content2 p {
+        font-size: 8.6px
+    }
+
+    .webseisaku__text-wrap p {
+        font-size: 8.6px;
+    }
+
+    .originalgoods__title-wrap,
+    .event__title-wrap {
+        font-size: 19px;
+    }
+
+    .originalgoods__text-wrap p,
+    .event__text-wrap p {
+        font-size: 8.6px;
+    }
+
+    #sidebar-1 {
+        display: none;
+    }
+
+    .entry-content{
+        margin-right: 10px;
+        margin-left: 10px;
+    }
+
+    .mitumori__container p {
+        font-size: 9px;
+     }
+    .seo-text .lead,
+    .content-link a {
+        font-size: 9px;
+    }
+
+    .seo-text .text {
+        font-size: 8.6px;
+    }
+
+
+    /* 動画制作お問い合わせcss */
+    body {
+        font-size: 11px;
+    }
+    .display__none-sp {
+        display: none;
+    }
+
+    .dougaseisaku__title-wrap {
+        font-size: 13px;
+        margin-top: -20%;
+     }
+
+     .name__span-3 {
+        font-size: 8.6px;
+    }
+
+    .name__span-4 {
+        font-size: 8.5px;
+    }
+
+     .name__span,
+     .nini__span {
+        font-size: 7.5px;
+     }
+
+     .font__wrap {
+        font-size: 10.4px;
+     }
+
+     .name__span-2 {
+        font-size: 10px;
+     }
+
+     .toiawase__nyuryoku {
+        font-size: 9.6862px ;
+     }
+
+     .file__kyoyu-wrap a {
+        font-size: 11px;
+
+     }
+
+     .nouhinkeisiki__text-wrap {
+        font-size: 8.4px;
+     }
+
+     .checkbox__text {
+        font-size: 8.1px;
+    }
+
+    .kibounouki__text {
+        font-size: 8.6px;
+    }
+
+    .upload__file-text {
+        font-size: 8.5px;
+    }
+
+    .textarea__text {
+        font-size: 8.5px;
+    }
+
+    .seisakujirei__text-1,
+    .checkbox__seisakujirei {
+        font-size: 9.7px;
+    }
+
+    .seisakujirei__text-2 {
+        font-size: 7.5px;
+    }
+
+    .kiyaku__warp a {
+        font-size: 8.45px;
+    }
+
+    .check__ryousyou {
+        font-size: 10.9px;
+    }span.wpcf7-list-item-label {
+        font-size: smaller;
+    }
+
+    /* 画像制作css */
+    
+    .gazouseisaku__text-font {
+        display: none;
+    }
+    .gazouseisaku__title-wrap {
+        font-size: 13px;
+        margin-top: -20%;
+     }
+
+     .wpcf7 select[name="menu-435"] {
+        width: 40%;
+        margin-left: 1vw;
+        font-size: 75%;
+        padding: 3px;
+        box-sizing: border-box;
+    }
+
+     .wpcf7 select[name="menu-350"] {
+        width: 40%;
+        margin-left: 6.8vw;
+        font-size: 75%;
+        padding: 3px;
+        box-sizing: border-box;
+    }
+
+    .wpcf7 input[name="text-987"] {
+        width: 40%;
+        margin-left: 3.9vw;
+        padding: 3px;
+        box-sizing: border-box;
+    }
+
+    /* WEB広告css */
+    .webkoukoku__title-line {
+        margin-top: -10%;
+    }
+
+    .webkoukoku__title {
+        font-size: 18.3px;
+    }
+
+    .webkoukoku__sub-title {
+        font-size: 12.3px;
+    }
+
+    .webkoukoku__text {
+        font-size: 11.074px;
+    }
+
+    .webkoukoku__merit-title {
+        font-size: 14.5757px;
+    }
+}
